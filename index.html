@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>mirna mohamed 2500163</title>
+</head>
+<body style="background-color:lightblue; font-family: Arial, sans-serif; padding: 20px;">
+
+<!-- زر تفاعلي لتغيير لون الخلفية -->
+<button onclick="changeTheme()" style="padding: 10px; cursor: pointer; background-color: navy; color: white; border: none; border-radius: 5px;">
+  تغيير لون الخلفية 🎨
+</button>
+
+<h1 style="color:blue; font-weight:bold; font-style:italic;">التخزين السحابي ودوره</h1>
+<p>
+<strong>الاسم: ميرنا محمد محمد الصباحي</strong>
+<br>
+<strong>الرقم الجامعي : 2500163</strong>
+</p>
+<hr>
+
+<h2 style="color:blue; font-weight:bold; font-style:italic;">المقدمة</h2>
+<p>
+اخترت موضوع التخزين السحابي لأن كتيرنا بنستخدمه كل يوم.
+زمان كنا بنحفظ على الفلاشة ولو ضاعت كل حاجة بتضيع.
+الموضوع بقى أسهل مع <strong>Google Drive</strong> دلوقتي.
+</p>
+
+<h2 style="color:blue; font-weight:bold; font-style:italic;">ما هو التخزين السحابي؟</h2>
+<p>
+هو حفظ الملفات على النت مش على الجهاز.
+يعني الملف بيترفع على سيرفرات جوجل وبيفضل هناك
+واقدر افتحه من أي موبايل.
+</p>
+<img src="cloud-storage.jpg" alt="صورة توضيحيه للتخزين السحابي " width="300">
+
+<h2 style="color:blue; font-weight:bold; font-style:italic;">كيف نعمل Google Drive؟</h2>
+<ul>
+<li>أول حاجة لازم يكون عندي حساب Gmail</li>
+<li>بمجرد ما اعمل الايميل باخد مساحة مجانية 15 جيجا</li>
+<li>بدخل على موقع <strong>drive.google.com</strong></li>
+<li>بلاقي زرار اسمه New وبدوس عليه واختار <strong>File Upload</strong></li>
+<li>بختار الملف من الجهاز وبستنى لحد ما يترفع</li>
+<li>بعد كده اقدر انظم الملفات في فولدرات زي المكتبة</li>
+<li>لو عايزة ابعت الملف لحد بدوس على كلمة <strong>Share</strong></li>
+</ul>
+
+<h2 style="color:blue; font-weight:bold; font-style:italic;">مميزات Google Drive</h2>
+<!-- زر لإظهار وإخفاء قائمة المميزات -->
+<button onclick="toggleFeatures()" style="padding: 5px 10px; cursor: pointer; margin-bottom: 10px;">
+  إظهار / إخفاء المميزات
+</button>
+
+<ul id="featuresList">
+<li><strong>التوفير:</strong> مش محتاج اشتري فلاشة</li>
+<li><strong>المشاركة:</strong> ابعت الملف لصحابي في ثانية</li>
+<li><strong>العمل الجماعي:</strong> انا وصحابي في نفس الملف في نفس اللحظة</li>
+<li><strong>الأمان:</strong> لو الموبايل ضاع ملفاتي لسه على الايميل</li>
+</ul>
+
+<h2 style="color:blue; font-weight:bold; font-style:italic;">أمثلة عملية</h2>
+<p>
+انا شخصيا برفع كل ابحاثي على جوجل درايف وببعت اللينك للدكاترة بدل الطباعة.
+واحنا كجروب مشروع عاملين فولدر واحد مشترك كل واحدة بتحط شغلها فيه.
+</p>
+
+<h2 style="color:blue; font-weight:bold; font-style:italic;">الخاتمة</h2>
+<p>
+في النهاية شايفة ان <strong>التخزين السحابي</strong> وبالاخص <strong>Google Drive</strong>
+بقى حاجة أساسية ومهمة جدا لكل طالب جامعي،
+لانه سهل الاستخدام وبيحل مشاكل كتير جدا وهي ضياع الملفات ونقص المساحة.
+</p>
+
+<!-- زر تقييم الصفحة -->
+<button onclick="showThanks()" style="padding: 10px; cursor: pointer; background-color: green; color: white; border: none; border-radius: 5px;">
+  اضغط هنا إذا أعجبك الموضوع 👍
+</button>
+
+<!-- كود الجافا سكريبت -->
+<script>
+  // 1. دالة تغيير لون الخلفية بين الأزرق الفاتح والأبيض
+  function changeTheme() {
+    if (document.body.style.backgroundColor === "lightblue") {
+      document.body.style.backgroundColor = "#f4f4f9";
+    } else {
+      document.body.style.backgroundColor = "lightblue";
+    }
+  }
+
+  // 2. دالة إظهار وإخفاء قائمة المميزات
+  function toggleFeatures() {
+    var list = document.getElementById("featuresList");
+    if (list.style.display === "none") {
+      list.style.display = "block";
+    } else {
+      list.style.display = "none";
+    }
+  }
+
+  // 3. دالة إظهار رسالة شكر تفاعلية
+  function showThanks() {
+    alert("شكراً لزيارتك صفحة الطالبة ميرنا محمد! 🌟");
+  }
+</script>
+
+</body>
+</html>
